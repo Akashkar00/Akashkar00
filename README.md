@@ -8,6 +8,7 @@ B.Tech, Biomedical Engineering · National Institute of Technology Rourkela, Ind
 
 Building reliable AI systems with a focus on retrieval, orchestration, evaluation, and deployment.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-akash--kar.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://akash-kar.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/akash-kar-0a7a7826a/)
 [![Email](https://img.shields.io/badge/Email-Contact-334155?style=flat-square)](mailto:karakash828@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Projects-334155?style=flat-square&logo=github)](https://github.com/Akashkar00?tab=repositories)
