@@ -6,7 +6,7 @@
 
 B.Tech, Biomedical Engineering · National Institute of Technology Rourkela, India
 
-Building reliable AI systems with a focus on retrieval, orchestration, evaluation, and deployment.
+Building reliable AI systems with a focus on retrieval, orchestration, evaluation, security, and deployment.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-akash--kar.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://akash-kar.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/akash-kar-0a7a7826a/)
