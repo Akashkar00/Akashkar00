@@ -29,8 +29,7 @@ I'm a Biomedical Engineering undergraduate at NIT Rourkela building AI applicati
 | :--- | :--- | :--- |
 | **Enterprise Agentic RAG** | Self-correcting knowledge retrieval with relevance grading, query rewriting, prompt-injection defenses, caching, and evaluation. | LangGraph · FastAPI · Qdrant · Redis · GCP |
 | **Clinical Trial Matcher** | Matches patient profiles against clinical trial eligibility criteria with retrieval and LLM-assisted clinical reasoning. | LangGraph · PubMedBERT · Qdrant |
-| **AI Clinical Scribe** | Converts consultation audio into structured clinical documentation using speech recognition and entity extraction. | Whisper · spaCy · FastAPI · React |
-| **MedGuide AI** | Analyzes handwritten prescriptions using a vision model, with a dedicated dataset and evaluation workflow. | Vision LLMs · Python · Evaluation |
+| **Clinical Note → Dialogue (QLoRA)** | Fine-tunes Qwen2.5-3B with QLoRA on a single consumer GPU for clinical-note-to-doctor-patient-dialogue generation, evaluated against larger zero-shot and retrieval baselines with bootstrap confidence intervals. | QLoRA · Qwen2.5 · Hugging Face · ROUGE · BERTScore |
 
 [Explore my repositories →](https://github.com/Akashkar00?tab=repositories)
 
